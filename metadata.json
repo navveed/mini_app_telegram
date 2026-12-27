@@ -1,0 +1,6 @@
+{
+  "name": "وقایع‌نگاری پانک",
+  "description": "مینی‌اپ وبلاگ شخصی تلگرام با طراحی رترو پیکسلی، پشتیبانی کامل از فارسی و راست‌به‌چپ، پخش‌کننده پادکست، نظرات تو در تو، استودیو لایه‌باز SVG و دستیار هوشمند.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
